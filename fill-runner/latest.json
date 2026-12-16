@@ -1,12 +1,12 @@
 {
  "v": 1,
  "name": "nbfill-runner",
- "version": "0.6.0",
- "platform": "mac",
- "sha256": "18ede2477a5139712d237ead961e695da3ff7f14b8227fc2ea9a15b509285467",
- "size": 3297486,
- "url": "https://github.com/SalisVallis/notify-bridge-releases/releases/download/fill-runner-v0.6.0/nbfill-runner-0.6.0.tar.gz",
- "tag": "fill-runner-v0.6.0",
- "commit": "5430045e2221ba899a7d79a20242f8a6d30ebbd4",
- "built_at": 1797356585071
+ "version": "0.7.0",
+ "platform": "windows",
+ "sha256": "e7e239878304e4672b0eaa52781c2355c5e82ef3aa5d2311bb71c5a800681777",
+ "size": 3326991,
+ "url": "https://github.com/SalisVallis/notify-bridge-releases/releases/download/fill-runner-v0.7.0/nbfill-runner-0.7.0.tar.gz",
+ "tag": "fill-runner-v0.7.0",
+ "commit": "685e23c0b7d25416b51e2f344eddb98421b32f72",
+ "built_at": 1797437602860
 }
